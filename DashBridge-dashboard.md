@@ -1,6 +1,6 @@
-# Единый дашборд: профили, панели и время
+# Работа с единым дашбордом
 
-Каждая кнопка, поле и ограничение описаны в [справочнике дашборда](https://github.com/Phuoctonge/DashBridge/wiki/Dashboard-reference).
+Кнопки, поля и ограничения описаны в [справочнике дашборда](https://github.com/Phuoctonge/DashBridge/wiki/Dashboard-reference).
 
 Откройте **Единый дашборд Grafana** из popup. Он объединяет панели Grafana в отдельной странице расширения.
 

@@ -1,6 +1,6 @@
-# Настройки: что менять и зачем
+# Настройка расширения
 
-Полный перечень каждого поля и переключателя: [справочник настроек](https://github.com/Phuoctonge/DashBridge/wiki/Settings-reference). Отдельно: [вкладка Grafana и служебные кнопки popup](https://github.com/Phuoctonge/DashBridge/wiki/Popup-Grafana).
+Поля и переключатели: [справочник настроек](https://github.com/Phuoctonge/DashBridge/wiki/Settings-reference). Отдельно: [Grafana в меню расширения](https://github.com/Phuoctonge/DashBridge/wiki/Popup-Grafana).
 
 Общие настройки открываются шестерёнкой из popup. Поля страницы сохраняются кнопкой **Сохранить все настройки**. Изменение переключателя само по себе не означает завершённую запись. Если продолжить ввод во время сохранения, новый ввод останется несохранённым.
 

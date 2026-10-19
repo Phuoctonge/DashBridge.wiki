@@ -1,6 +1,6 @@
-# Массовый сбор Grafana
+# Массовый сбор снимков
 
-Все поля, правила и режимы сохранения: [полный справочник Batch и Series](https://github.com/Phuoctonge/DashBridge/wiki/Batch-reference).
+Поля, правила и режимы сохранения: [параметры Batch и Series](https://github.com/Phuoctonge/DashBridge/wiki/Batch-reference).
 
 Batch нужен для PNG/ZIP по нескольким панелям и периодам. Откройте **Grafana → Массовый сбор** в popup. Если раздел скрыт, включите его в общих настройках модулей.
 

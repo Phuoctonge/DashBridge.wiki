@@ -1,6 +1,6 @@
-# PNG, анализ и сводное сообщение
+# Снимки и сообщения
 
-Все переключатели сообщения, SLA и коллажа: [полный справочник](https://github.com/Phuoctonge/DashBridge/wiki/Report-reference). Формулы и условия анализа: [CPU/RAM](https://github.com/Phuoctonge/DashBridge/wiki/Metric-recognition).
+Параметры сообщения, SLA и коллажа: [настройки сообщения и SLA](https://github.com/Phuoctonge/DashBridge/wiki/Report-reference). Формулы и условия анализа: [CPU/RAM](https://github.com/Phuoctonge/DashBridge/wiki/Metric-recognition).
 
 ## Один график
 

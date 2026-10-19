@@ -1,6 +1,6 @@
-# Инструменты обычной Grafana
+# Работа с панелями Grafana
 
-Подробно: [все настройки графика](https://github.com/Phuoctonge/DashBridge/wiki/Panel-reference), [распознавание и расчёты CPU/RAM](https://github.com/Phuoctonge/DashBridge/wiki/Metric-recognition).
+Подробно: [настройки графика](https://github.com/Phuoctonge/DashBridge/wiki/Panel-reference), [распознавание и расчёты CPU/RAM](https://github.com/Phuoctonge/DashBridge/wiki/Metric-recognition).
 
 Сначала [подключите домен](https://github.com/Phuoctonge/DashBridge/wiki/Quick-start). Расширение работает поверх открытой Grafana и её текущей авторизации. Изменения вида и вычисления применяются в браузере; серверный dashboard не сохраняется.
 

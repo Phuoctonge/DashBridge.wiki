@@ -6,20 +6,7 @@
 
 Установка и обновление: [официальные выпуски](https://github.com/Phuoctonge/DashBridge/releases) и [инструкция в репозитории](https://github.com/Phuoctonge/DashBridge).
 
-## Полный справочник
-
-| Раздел | Что объясняет |
-|---|---|
-| [Каждое поле общих настроек](https://github.com/Phuoctonge/DashBridge/wiki/Settings-reference) | Действие при включении/выключении, defaults, сохранение и ошибки |
-| [Вкладка Grafana в popup](https://github.com/Phuoctonge/DashBridge/wiki/Popup-Grafana) | Ссылки, сбор, отладка и очистка; отдельно — отключённая необязательная функция времени |
-| [Почему нет CPU/RAM и как они считаются](https://github.com/Phuoctonge/DashBridge/wiki/Metric-recognition) | Подключения, названия, полный набор, ключевые слова, формулы и анализ |
-| [Каждый переключатель графика](https://github.com/Phuoctonge/DashBridge/wiki/Panel-reference) | Внешний вид, столбцы, фильтры, порог, уведомления и серии |
-| [Все действия единого дашборда](https://github.com/Phuoctonge/DashBridge/wiki/Dashboard-reference) | Профили, добавление, карточки, время, refresh, переменные и курсор |
-| [Все настройки сообщения](https://github.com/Phuoctonge/DashBridge/wiki/Report-reference) | Источники SLA, warning, условия, расчёты, подстановки и коллаж |
-| [Все параметры Batch / Series](https://github.com/Phuoctonge/DashBridge/wiki/Batch-reference) | Выбор панелей, интервалы, правила, режимы и обработка ошибок |
-| [Диагностика Grafana](https://github.com/Phuoctonge/DashBridge/wiki/Diagnostic-tools) | Test Runner, выбор сценариев, статусы и экспорт результатов |
-
-## Начните здесь
+## Начало работы
 
 1. [Подключите Grafana и проверьте кнопки](https://github.com/Phuoctonge/DashBridge/wiki/Quick-start).
 2. [Разберитесь в общих настройках](https://github.com/Phuoctonge/DashBridge/wiki/Settings).
@@ -28,7 +15,20 @@
 5. [Сохраните изображение или подготовьте сообщение](https://github.com/Phuoctonge/DashBridge/wiki/Screenshots-and-reports).
 6. [Соберите много изображений в ZIP](https://github.com/Phuoctonge/DashBridge/wiki/Batch).
 
-Если результат отличается от ожидаемого, откройте [«Если не работает»](https://github.com/Phuoctonge/DashBridge/wiki/Troubleshooting).
+Если результат отличается от ожидаемого, откройте [«Решение проблем»](https://github.com/Phuoctonge/DashBridge/wiki/Troubleshooting).
+
+## Справочники
+
+| Раздел | Содержание |
+|---|---|
+| [Общие настройки](https://github.com/Phuoctonge/DashBridge/wiki/Settings-reference) | Подключения, модули, значения по умолчанию и сохранение |
+| [Grafana в меню расширения](https://github.com/Phuoctonge/DashBridge/wiki/Popup-Grafana) | Ссылки на дашборды, массовый сбор и служебные кнопки |
+| [Метрики CPU, RAM и Load](https://github.com/Phuoctonge/DashBridge/wiki/Metric-recognition) | Распознавание панелей, исходные данные, формулы и анализ |
+| [Настройки графика](https://github.com/Phuoctonge/DashBridge/wiki/Panel-reference) | Внешний вид, преобразования, фильтры, пороги и серии |
+| [Управление дашбордом](https://github.com/Phuoctonge/DashBridge/wiki/Dashboard-reference) | Профили, карточки, время, обновление и переменные |
+| [Настройки сообщения и SLA](https://github.com/Phuoctonge/DashBridge/wiki/Report-reference) | Шаблоны, расчёты SLA, подстановки и коллаж |
+| [Параметры Batch и Series](https://github.com/Phuoctonge/DashBridge/wiki/Batch-reference) | Выбор панелей, интервалы, правила и обработка ошибок |
+| [Диагностика Grafana](https://github.com/Phuoctonge/DashBridge/wiki/Diagnostic-tools) | Выбор проверок, статусы и экспорт результатов |
 
 ## Где искать функцию
 

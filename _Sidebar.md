@@ -1,17 +1,25 @@
 [Главная](https://github.com/Phuoctonge/DashBridge/wiki/Home)
 
+**Начало работы**
+
 - [Первый запуск](https://github.com/Phuoctonge/DashBridge/wiki/Quick-start)
-- [Настройки](https://github.com/Phuoctonge/DashBridge/wiki/Settings)
-- [Панели Grafana](https://github.com/Phuoctonge/DashBridge/wiki/Grafana-panels)
-- [Единый дашборд](https://github.com/Phuoctonge/DashBridge/wiki/DashBridge-dashboard)
-- [PNG и сообщения](https://github.com/Phuoctonge/DashBridge/wiki/Screenshots-and-reports)
-- [Batch / Series](https://github.com/Phuoctonge/DashBridge/wiki/Batch)
-- [Если не работает](https://github.com/Phuoctonge/DashBridge/wiki/Troubleshooting)
-- [Все поля настроек](https://github.com/Phuoctonge/DashBridge/wiki/Settings-reference)
-- [Вкладка Grafana в popup](https://github.com/Phuoctonge/DashBridge/wiki/Popup-Grafana)
-- [Распознавание CPU / RAM / Load](https://github.com/Phuoctonge/DashBridge/wiki/Metric-recognition)
-- [Все переключатели графика](https://github.com/Phuoctonge/DashBridge/wiki/Panel-reference)
-- [Все действия дашборда](https://github.com/Phuoctonge/DashBridge/wiki/Dashboard-reference)
-- [Все параметры сообщения и SLA](https://github.com/Phuoctonge/DashBridge/wiki/Report-reference)
-- [Все параметры Batch / Series](https://github.com/Phuoctonge/DashBridge/wiki/Batch-reference)
+- [Настройка расширения](https://github.com/Phuoctonge/DashBridge/wiki/Settings)
+- [Работа с панелями Grafana](https://github.com/Phuoctonge/DashBridge/wiki/Grafana-panels)
+- [Работа с единым дашбордом](https://github.com/Phuoctonge/DashBridge/wiki/DashBridge-dashboard)
+- [Снимки и сообщения](https://github.com/Phuoctonge/DashBridge/wiki/Screenshots-and-reports)
+- [Массовый сбор снимков](https://github.com/Phuoctonge/DashBridge/wiki/Batch)
+
+**Справочники**
+
+- [Общие настройки](https://github.com/Phuoctonge/DashBridge/wiki/Settings-reference)
+- [Grafana в меню расширения](https://github.com/Phuoctonge/DashBridge/wiki/Popup-Grafana)
+- [Метрики CPU, RAM и Load](https://github.com/Phuoctonge/DashBridge/wiki/Metric-recognition)
+- [Настройки графика](https://github.com/Phuoctonge/DashBridge/wiki/Panel-reference)
+- [Управление дашбордом](https://github.com/Phuoctonge/DashBridge/wiki/Dashboard-reference)
+- [Настройки сообщения и SLA](https://github.com/Phuoctonge/DashBridge/wiki/Report-reference)
+- [Параметры Batch и Series](https://github.com/Phuoctonge/DashBridge/wiki/Batch-reference)
+
+**Помощь**
+
+- [Решение проблем](https://github.com/Phuoctonge/DashBridge/wiki/Troubleshooting)
 - [Диагностика Grafana](https://github.com/Phuoctonge/DashBridge/wiki/Diagnostic-tools)
